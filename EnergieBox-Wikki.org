@@ -1,0 +1,7 @@
+*** * Welcome to the EnergieBox wiki!
+
++ Zweck des Programms (Autarke Energieversorgung, Wasserherstellung, Roboter für Automatische Produktherstellung bei Shop Bestellungen)
++ Hardware Vorrasusetzungen
++ Schaltpläne
++ App Nutzung
++ Andere kompatible Entwicklungen* 
